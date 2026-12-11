@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+.cuadrado{
+    margin-top: 500px;
+    display: flex;
+    justify-content: center;
+    
+}
+.uno{
+    background-color: rgb(204, 179, 228);
+    width: 200px;
+    height: 200px;
+}
+.dos{
+    background-color: rgb(156, 103, 206);
+    width: 200px;
+    height: 200px;
+}
+.tres{
+    background-color: rgb(139, 58, 214);
+    width: 200px;
+    height: 200px;
+}
+.cuatro{
+   
+     background-color: rgb(102, 33, 167);
+     width: 200px;
+    height: 200px;
+}
+.cinco{
+    background-color: rgb(68, 8, 124);
+    width: 200px;
+    height: 200px;
+   
+}
+.seis{
+    background-color: rgb(45, 3, 85);
+    width: 200px;
+    height: 200px;
+}
+
+.texto{
+    margin-top: 100px;
+   font-size: 30px;
+    display: flex;
+    justify-content: center;
+}
+a{
+    margin-left: 60px;
+}
+a:link{
+    color: greenyellow;
+}
+a:visited{
+ color: purple;
+ 
+}
+
+a:hover{
+    color: red;
+}
