@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.contenedor{
+    margin: 0 auto;
+    margin-top: 70px;
+    width: 80vw;
+    height: 70vh;
+    background-color: gray;
+}
+.caja1{
+    width: 60vw;
+    height: 30vh;
+      background-color: fuchsia;
+}
+.caja2{
+    width: 20vw;
+    height: 30vh;
+      background-color: greenyellow;
+}
+.caja3{
+     width: 80vw;
+    height: 10vh;
+      background-color: red;
+}
