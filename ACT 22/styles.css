@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contenedor{
+    width: 90vw;
+    height: 100vh;
+   border:  0.1vw solid black;
+    flex-direction: row;
+    display: flex;
+    justify-content: center; 
+    margin: 5vw auto;
+}
+.cajaF{
+    margin: 1vw;
+    padding: 0.5vw;
+    background-color: palevioletred;
+    color: antiquewhite;
+}
